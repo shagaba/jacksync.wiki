@@ -22,9 +22,9 @@ Inspired by [RFC 6902 (JSON Patch)](http://tools.ietf.org/html/rfc6902) and [RFC
 	"approvedVersion" : null,
 	"targetChecksum" : "Checksum",
 	"operations" : [
-		{op : "replace", path : "/title", value : "How To Use Sync Capsule" },
-		{op : "add", path : "/author", value : "shagaba" },
-		{op : "add", path : "/tags/3", value : "sync" }
+		{ "op" : "replace", "path" : "/title", "value" : "How To Use Sync Capsule" },
+		{ "op" : "add", "path" : "/author", "value" : "shagaba" },
+		{ "op" : "add", "path" : "/tags/3", "value" : "sync" }
 	]
 }
 ```
