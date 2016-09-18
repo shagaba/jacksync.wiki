@@ -10,6 +10,7 @@ A JSON merge patch document describes changes to be made to a target JSON docume
 ```json
 {
 	"op": "merge", 
+	"path" : "/", 
 	"value" : { 
 		"title" : null,
 		"author" : { 
