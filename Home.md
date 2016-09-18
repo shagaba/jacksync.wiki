@@ -1,6 +1,6 @@
 # jacksync
 
-## Creating and applying patches
+## Creating and applying sync patches
 
 Jacksync provides a library for synchronization by producing and applying a JSON patches to Java objects. 
 Inspired by [RFC 6902 (JSON Patch)](http://tools.ietf.org/html/rfc6902) and [RFC 7386 (JSON Merge Patch)](http://tools.ietf.org/html/rfc7386) written in Java, which uses Jackson at its core.
