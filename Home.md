@@ -1,4 +1,4 @@
-# jacksync
+# Jacksync
 
 ## Creating and applying sync patches
 
